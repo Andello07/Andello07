@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Andello07">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3500&pause=1200&color=BFBFBF&center=true&vCenter=true&width=520&lines=it's+always+raining+in+the+terminal.;laravel+%E2%80%A2+livewire+%E2%80%A2+react+%E2%80%A2+react+native;building+quiet+things+that+work.;andelo.+%E2%80%94+digital+studio" alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3500&pause=1200&color=BFBFBF&center=true&vCenter=true&width=520&lines=laravel+%E2%80%A2+livewire+%E2%80%A2+react+%E2%80%A2+react+native;building+quiet+things+that+work.;andelo.+%E2%80%94+digital+studio" alt="typing" />
   </a>
 </p>
 
@@ -66,13 +66,17 @@ status:      altijd aan het leren, altijd aan het bouwen
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Andello07&bg_color=0d0d0d&color=a6a6a6&line=e6e6e6&point=ffffff&area=true&area_color=3a3a3a&hide_border=true&custom_title=activiteit" alt="activity graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Andello07/Andello07/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Andello07/Andello07/output/snake.svg" />
+    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/Andello07/Andello07/output/snake-dark.svg" />
+  </picture>
 </p>
 
 <br>
 
 <!-- ═══════════════════════  CONTACT  ═══════════════════════ -->
-<h3 align="center">── spoor ──</h3>
+<h3 align="center">── contact ──</h3>
 
 <p align="center">
   <a href="https://andelo.nl"><img src="https://img.shields.io/badge/andelo.nl-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
@@ -81,8 +85,3 @@ status:      altijd aan het leren, altijd aan het bouwen
   <a href="mailto:fandalou@outlook.com"><img src="https://img.shields.io/badge/mail-000000?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
 </p>
 
-<br>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:1a1a1a,100:000000&height=60&section=footer&text=case%20closed.&fontSize=16&fontColor=595959&fontAlignY=50" width="100%" alt="footer" />
-</p>
